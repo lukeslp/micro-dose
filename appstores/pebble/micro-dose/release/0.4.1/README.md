@@ -1,6 +1,6 @@
 # Micro Dose Syndicate for Pebble
 
-By Luke Steuber. Native testing build 0.4.1.
+Native testing build 0.4.1.
 
 A fictional calculator-era economy adapted for Pebble. The dashboard has a city silhouette, a large cash plaque, labeled credibility/heat meters and an outlined setting card with an accent tab. Menus use an accent tab and outline to identify selection. Version 0.4.0 adds a career campaign and a deliberate way to reduce heat. Read the night's intel, set price, quantity, quality and distribution, then run the night. Grow cash and credibility while keeping heat below 100. Negative cash ends the run; heat at 100 brings a bust.
 
@@ -41,7 +41,7 @@ Each completed night shows a 144 by 64 pixel city postcard: quiet rooftops, a br
 
 The report uses the completed night, not tomorrow's forecast. Bust and bankruptcy take priority, then high/rising heat, losses, shortages, nightlife and strong profits. Cosmetic variation never advances the economy random generator. Drawings provide shape cues alongside color. Art is bundled offline and released from memory when leaving a report.
 
-City backdrop: FabinhoSC's CC0 Skyline Background. See `src/art/CREDITS.md` for provenance. Foreground drawings by Luke Steuber.
+City backdrop: FabinhoSC's CC0 Skyline Background. See `src/art/CREDITS.md` for provenance. I drew the foregrounds.
 
 ## Build and test
 
@@ -77,3 +77,7 @@ and clears the drawing layer reference. This keeps delayed input from acting
 on a hidden or destroyed game screen. The save format, app identity and economy
 rules are unchanged. It is a local testing candidate; physical focus transitions
 still need watch testing.
+
+## License
+
+MIT. See [LICENSE](../../LICENSE). The third-party city backdrop is CC0; see [art credits](../../src/art/CREDITS.md).

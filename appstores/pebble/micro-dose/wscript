@@ -1,3 +1,5 @@
+import json
+
 top = '.'
 out = 'build'
 
@@ -9,10 +11,12 @@ def configure(ctx):
 
 def build(ctx):
     ctx.load('pebble_sdk')
+    version = json.loads(ctx.path.find_node('package.json').read())['version']
     binaries = []
     cached_env = ctx.env
     for platform in ctx.env.TARGET_PLATFORMS:
         ctx.env = ctx.all_envs[platform]
+        ctx.env.append_unique('DEFINES', ['MICRO_DOSE_VERSION="{}"'.format(version)])
         ctx.env.append_unique('CFLAGS', ['-fstack-usage', '-Werror=stack-usage=512'])
         ctx.set_group(ctx.env.PLATFORM_NAME)
         app_elf = '{}/pebble-app.elf'.format(ctx.env.BUILD_DIR)

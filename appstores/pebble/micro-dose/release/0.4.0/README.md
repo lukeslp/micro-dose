@@ -1,6 +1,6 @@
 # Micro Dose Syndicate for Pebble
 
-By Luke Steuber. Native testing build 0.4.0.
+Native testing build 0.4.0.
 
 A fictional calculator-era economy adapted for Pebble. The dashboard has a city silhouette, a large cash plaque, labeled credibility/heat meters and an outlined setting card with an accent tab. Menus use an accent tab and outline to identify selection. Version 0.4.0 adds a career campaign and a deliberate way to reduce heat. Read the night's intel, set price, quantity, quality and distribution, then run the night. Grow cash and credibility while keeping heat below 100. Negative cash ends the run; heat at 100 brings a bust.
 
@@ -41,7 +41,7 @@ Each completed night shows a 144 by 64 pixel city postcard: quiet rooftops, a br
 
 The report uses the completed night, not tomorrow's forecast. Bust and bankruptcy take priority, then high/rising heat, losses, shortages, nightlife and strong profits. Cosmetic variation never advances the economy random generator. Drawings provide shape cues alongside color. Art is bundled offline and released from memory when leaving a report.
 
-City backdrop: FabinhoSC's CC0 Skyline Background. See `src/art/CREDITS.md` for provenance. Foreground drawings by Luke Steuber.
+City backdrop: FabinhoSC's CC0 Skyline Background. See `src/art/CREDITS.md` for provenance. I drew the foregrounds.
 
 ## Build and test
 
@@ -70,3 +70,7 @@ and property resume, and continues playing after Empire. Packaging requires both
 the basic interaction suite and this campaign suite for each target and exact PBW.
 
 Both native suites pass on both watch shapes for the exact 0.4.0 PBW. Purchase-triggered promotions show the new rank, and the final promotion says Empire built.
+
+## License
+
+MIT. See [LICENSE](../../LICENSE). The third-party city backdrop is CC0; see [art credits](../../src/art/CREDITS.md).

@@ -2,6 +2,11 @@
 .env
 .env.*
 
+# Generated logs and Python caches
+*.log
+__pycache__/
+*.py[cod]
+
 # OS files
 .DS_Store
 Thumbs.db

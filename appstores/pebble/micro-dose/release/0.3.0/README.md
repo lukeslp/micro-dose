@@ -1,6 +1,6 @@
 # Micro Dose Syndicate for Pebble
 
-By Luke Steuber. Native testing build 0.3.0.
+Native testing build 0.3.0.
 
 A fictional calculator-era economy adapted for Pebble. The dashboard has a city silhouette, a large cash plaque, labeled credibility/heat meters and an outlined setting card with an accent tab. Menus use an accent tab and outline to identify selection. Existing saves and economy rules are unchanged. Read the night's intel, set price, quantity, quality and distribution, then run the night. Grow cash and credibility while keeping heat below 100. Negative cash ends the run; heat at 100 brings a bust.
 
@@ -22,7 +22,7 @@ Each completed night shows a 144 by 64 pixel city postcard: quiet rooftops, a br
 
 The report uses the completed night, not tomorrow's forecast. Bust and bankruptcy take priority, then high/rising heat, losses, shortages, nightlife and strong profits. Cosmetic variation never advances the economy random generator. Drawings provide shape cues alongside color. Art is bundled offline and released from memory when leaving a report; existing saves and rules are unchanged.
 
-City backdrop: FabinhoSC's CC0 Skyline Background. See `src/art/CREDITS.md` for provenance. Foreground drawings by Luke Steuber.
+City backdrop: FabinhoSC's CC0 Skyline Background. See `src/art/CREDITS.md` for provenance. I drew the foregrounds.
 
 ## Build and test
 
@@ -46,3 +46,7 @@ Targets: Pebble Time 2 (`emery`, 200 by 228) and Pebble Round 2 (`gabbro`, 260 b
 Native emulator validation uses firmware 4.33.2. Older firmware and physical watches are unverified. The firmware check alone does not prove compatibility with an older app loader. Physical touch accuracy, readability and battery behavior need device testing. Luke's separate Hexsweeper launch failure is unresolved; these packages are testing builds, not a claim that the watch connection or launch issue has been fixed.
 
 Packaged artifacts live under `release/0.3.0/`, including PBW, standalone native source, screenshots, reports and SHA-256 sums. Version 0.2.0 has an Unlisted store draft. This 0.3.0 candidate is staged locally.
+
+## License
+
+MIT. See [LICENSE](../../LICENSE). The third-party city backdrop is CC0; see [art credits](../../src/art/CREDITS.md).

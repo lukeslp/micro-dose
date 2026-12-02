@@ -1,14 +1,14 @@
 # Micro Dose Syndicate
 
-[![Live Demo](https://img.shields.io/badge/demo-live-brightgreen)](https://dr.eamer.dev/games/micro-dose/)
+I built Micro Dose Syndicate as a browser economy game inspired by calculator-era dealer sims, with a native Pebble adaptation. Run a fictional micro-dose lab, read street intel, tune your purity, and grow an empire while managing heat and cash.
 
-Modern neon UI meets the cult-classic 90s "drug dealer" sim. Run a clandestine micro-dose lab, read street intel, tune your purity, and grow an empire without letting the Task Force or bankruptcy crush your timeline.
+[Play the browser edition](https://dr.eamer.dev/games/micro-dose/), or see the [Pebble edition](appstores/pebble/micro-dose/README.md) for controls, build instructions and validation limits.
 
 ## Overview
 
-- **Theme** – neon-soaked, UX-forward take on the calculator-era classic
-- **Loop** – scan intel → choose price/purity/cook count/distribution → run the night → parse the Street Wire
-- **Goal** – stack cash while balancing cred growth and rising heat
+- **Theme**: a neon take on the calculator-era classic
+- **Loop**: scan intel → choose price/purity/cook count/distribution → run the night → parse the Street Wire
+- **Goal**: stack cash while balancing cred growth and rising heat
 
 ## Core Systems
 
@@ -34,27 +34,50 @@ Modern neon UI meets the cult-classic 90s "drug dealer" sim. Run a clandestine m
 
 ## Controls
 
-- **Price per bag** – recommended $60–$160; whales pay more but raise heat.
-- **Bags to cook** – total product prepped for the night (unsold bags become leftovers).
-- **Cut quality** – range input from 60–100% purity.
-- **Distribution lane** – radio options for each strategy with reach/heat summaries.
-- **Run Night / Restart Game** – simulate or reset the timeline.
+- **Price per bag**: recommended $60–$160; whales pay more but raise heat.
+- **Bags to cook**: total product prepped for the night (unsold bags become leftovers).
+- **Cut quality**: range input from 60–100% purity.
+- **Distribution lane**: radio options for each strategy with reach/heat summaries.
+- **Run Night / Restart Game**: simulate or reset the timeline.
 
 ## Tech Notes
 
 - Vanilla HTML, CSS, and JavaScript. No build tooling.
 - HTML5 Canvas chart for the cash timeline.
 - Responsive CSS grid plus glass/neon styling.
-- Works offline once the page and assets are cached.
+- The browser game runs from a local HTTP server without a build step. Progress saves in browser local storage; clearing site data removes it.
+- The hosted page requests GoatCounter analytics. The game itself uses the bundled CSS and JavaScript; automatic offline caching is not configured.
+
+## Pebble edition
+
+The native C edition targets Pebble Time 2 (`emery`) and Pebble Round 2 (`gabbro`). It includes the core economy, districts, fronts and career progression. It omits the browser's crew, asset upgrades, rivals, challenges and prestige systems.
+
+With Pebble SDK 4.33.1 and pebble-tool installed:
+
+```sh
+cd appstores/pebble/micro-dose
+pebble build
+sh test/core.sh
+```
+
+The host C tests can run without the Pebble SDK. Committed emulator reports cover firmware 4.33.2; physical-watch acceptance and older firmware remain unverified. The [publication receipt](appstores/pebble/micro-dose/release/0.5.2/publication.json) records version 0.5.2 as published.
 
 ## Structure
 
 ```
 micro-dose/
-├── index.html    # Markup + layout
-├── styles.css    # Neon/glass visual theme
-├── game.js       # State machine + sim logic
-└── README.md     # This file
+├── index.html              # Browser markup and layout
+├── styles.css              # Browser visual theme
+├── game.js                 # Browser state and simulation
+├── appstores/pebble/micro-dose/
+│   ├── src/                # Native C and source art
+│   ├── resources/          # Watch images
+│   ├── test/               # Host and emulator tests
+│   ├── tools/              # Release packaging
+│   ├── release/            # Versioned packages and validation evidence
+│   └── store/              # Store listings and media
+├── docs/                   # Pebble review notes
+└── LICENSE
 ```
 
 ## Quick Tips
@@ -65,3 +88,7 @@ micro-dose/
 - Watch the cash chart slope; sustained dips mean you should drop price or batches immediately.
 
 Have fun rewriting playground legend history.
+
+## License
+
+MIT. See [LICENSE](LICENSE). The Pebble city backdrop is third-party CC0 art by FabinhoSC; its source archive and notices are preserved in [art credits](appstores/pebble/micro-dose/src/art/CREDITS.md).

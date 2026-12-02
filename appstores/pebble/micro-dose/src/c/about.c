@@ -24,6 +24,6 @@ void about_draw(GContext *c, int width) {
   if (portrait)
     graphics_draw_bitmap_in_rect(c, portrait, GRect((width - 96) / 2, 47, 96, 96));
   line(c, "Luke Steuber", width, 144, 31, UI_FONT_BODY);
-  line(c, "Version 0.5.1", width, 176, 23, UI_FONT_SMALL);
+  line(c, "Version " MICRO_DOSE_VERSION, width, 176, 23, UI_FONT_SMALL);
   line(c, "Select / Back: return", width, 203, 23, UI_FONT_SMALL);
 }

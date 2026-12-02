@@ -1,6 +1,6 @@
 # Micro Dose Syndicate for Pebble
 
-By Luke Steuber. Native testing build 0.5.2.
+Native edition, version 0.5.2.
 
 A fictional calculator-era economy adapted for Pebble. Read the night's intel, set price, quantity, quality and distribution, then run the night. Grow cash and credibility while keeping heat below 100. Negative cash ends the run; heat at 100 brings a bust.
 
@@ -47,7 +47,7 @@ Each completed night shows a 180 by 80 pixel city postcard: quiet rooftops, a br
 
 The report uses the completed night, not tomorrow's forecast. Bust and bankruptcy take priority, then high/rising heat, losses, shortages, nightlife and strong profits. Cosmetic variation never advances the economy random generator. Drawings provide shape cues alongside color. Art is bundled offline and released from memory when leaving a report.
 
-City backdrop: FabinhoSC's CC0 Skyline Background. See `src/art/CREDITS.md` for provenance. Foreground drawings by Luke Steuber.
+City backdrop: FabinhoSC's CC0 Skyline Background. See `src/art/CREDITS.md` for provenance. I drew the foregrounds.
 
 ## Build and test
 
@@ -66,7 +66,7 @@ Targets: Pebble Time 2 (`emery`, 200 by 228) and Pebble Round 2 (`gabbro`, 260 b
 
 Native emulator validation uses firmware 4.33.2. Older firmware and physical watches are unverified. Physical touch accuracy, readability under room light and battery behavior still need device testing.
 
-The 0.5.2 candidate uses `release/0.5.2/` for its PBW, standalone native source, screenshots, reports and SHA-256 sums. [Micro Dose 0.5.1](https://apps.repebble.com/0e8d7ac981644076ac833e25) remains the public version; its Store download matches the frozen PBW. See the [publication receipt](store/0.5.1/publication.json). Older release packages remain available.
+The [publication receipt](publication.json) records [Micro Dose 0.5.2](https://apps.repebble.com/0e8d7ac981644076ac833e25) as published on October 5, 2026. Release packages, screenshots, reports and SHA-256 sums are retained under `release/`. These reports describe the frozen release packages; rebuilding the current source can produce a different PBW.
 
 
 The native campaign suite (`test/native_campaign.py emery` and `gabbro`, using
@@ -83,3 +83,7 @@ and clears the drawing layer reference. This keeps delayed input from acting
 on a hidden or destroyed game screen. The save format, app identity and economy
 rules are unchanged. These protections remain in 0.5.0; physical focus transitions
 still need watch testing.
+
+## License
+
+MIT. See [LICENSE](../../LICENSE). The third-party city backdrop is CC0; see [art credits](../../src/art/CREDITS.md).

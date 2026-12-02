@@ -1,2 +1,4 @@
 build/
 .lock-waf*
+release/**/*.pbw
+release/**/*-source.zip

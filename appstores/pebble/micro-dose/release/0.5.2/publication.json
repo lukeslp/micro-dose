@@ -10,20 +10,7 @@
     "emery",
     "gabbro"
   ],
-  "authorization": "Owner explicitly authorized reviewed replacements; gallery delivered before uploading.",
   "physicalAcceptance": "Pending",
-  "mirror": {
-    "url": "https://github.com/ambient-time/pebble-micro-dose",
-    "visibility": "PRIVATE",
-    "defaultBranch": "main",
-    "sha": "1100aee181672799a7091db328ef78e819e0afbb",
-    "tree": "088e0c921e2d7e55fe118078f8f6c172c2f537d9",
-    "packageVersion": "0.5.2",
-    "uuid": "019023c6-f7ee-470b-bd83-83a849974d80",
-    "sourceZipSHA256": "7d288f122ebea08af4f6499bee5e37a4890b5b4e5bed5ce11a37249152189f69",
-    "verifiedAt": "2026-10-05T05:30:28.006083+00:00",
-    "sourceArchiveParity": "Every archived project file byte-matches private mirror main; prior history retained."
-  },
   "submittedAt": "2026-10-05T05:38:48.893192+00:00",
   "state": "published",
   "savedMedia": [
@@ -312,7 +299,7 @@
   "published": true,
   "visible": true,
   "title": "Micro Dose",
-  "description": "Remember that drug game on your graphing calculator? ... that.\r\n\r\nA fictional calculator-era underworld economy. Read the night\u2019s forecast, set price, quantity, quality and distribution, then run the night and see what happened. \r\n\r\nClimb six career levels from Runner to Empire. Earn profits, buy districts and fronts, and unlock new distribution routes. Career shows your next unfinished goal. Lay low reduces heat while your fronts still bring in income.\r\n\r\nBuild the Empire by earning $60,000 net, owning all six districts and three fronts, and keeping heat below 60. You can keep playing afterward. Negative cash or heat at 100 ends the campaign. Up and Down browse; Select edits or acts. Progress saves automatically.\r\n\r\nFor Pebble Time 2 and Round 2. Touch requires firmware 4.33.2; button controls remain available. By Luke Steuber.",
+  "description": "Remember that drug game on your graphing calculator? ... that.\r\n\r\nA fictional calculator-era underworld economy. Read the night\u2019s forecast, set price, quantity, quality and distribution, then run the night and see what happened. \r\n\r\nClimb six career levels from Runner to Empire. Earn profits, buy districts and fronts, and unlock new distribution routes. Career shows your next unfinished goal. Lay low reduces heat while your fronts still bring in income.\r\n\r\nBuild the Empire by earning $60,000 net, owning all six districts and three fronts, and keeping heat below 60. You can keep playing afterward. Negative cash or heat at 100 ends the campaign. Up and Down browse; Select edits or acts. Progress saves automatically.\r\n\r\nFor Pebble Time 2 and Round 2. Touch requires firmware 4.33.2; button controls remain available.",
   "releaseId": "67d1187a050546fbb0ad67f7",
   "publishedAt": "2026-10-05T05:39:00.228",
   "verifiedAt": "2026-10-05T05:39:01.827054+00:00",
